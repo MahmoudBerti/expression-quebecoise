@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Expressions Québécoises - Jeu</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h1>Jeu des expressions québécoises</h1>
+        <h2>Réalisé par le professeur Mahmoud Alhadji</h2>
+    <div id="expression-box">
+    <p id="expression">Clique sur "Nouvelle expression"</p>
+    <img id="expr-image" src="" alt="Image expression" style="display:none; max-width:300px; margin-top:10px;">
+    <button id="show-meaning-btn" onclick="showMeaning()" style="display:none; margin-top:10px;">Afficher le sens</button>
+    <p id="meaning" style="display:none; font-style:italic; margin-top:10px;"></p>
+</div>
+
+    <button onclick="getExpression()">Nouvelle expression</button>
+
+    <h2>Donner un point :</h2>
+<div>
+    <button onclick="addPoint('groupe1')" style="background:#e74c3c;">+ Groupe 1</button>
+    <button onclick="addPoint('groupe2')" style="background:#9b59b6;">+ Groupe 2</button>
+</div>
+
+<h2>Scores :</h2>
+<p id="scores">Groupe 1 : 0 | Groupe 2 : 0</p>
+
+<button onclick="resetGame()" style="background:#f39c12;">Réinitialiser</button>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

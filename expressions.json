@@ -1,0 +1,123 @@
+[
+  {
+    "text": "Avoir de la broue dans le toupet",
+    "image": "/static/img/broue.png",
+    "meaning": "Être très occupé, avoir beaucoup de choses à faire en même temps."
+  },
+
+  {
+    "text": "Avoir le bec sucré",
+    "image": "/static/img/bec.png",
+    "meaning": "Si vous êtes gourmand et que vous avez une faiblesse pour le chocolat, les bonbons et autres sucreries,"
+  },
+
+  {
+    "text": "Les bottines doivent suivre les babines",
+    "image": "/static/img/bottines.png",
+    "meaning": "Cette expression très imagée et souvent utilisée en politique signifie que les actions doivent suivre les paroles; que les mots ne suffisent pas, il faut passer à l’action et tenir ses promesses."
+  },
+
+  {
+    "text": "Attache ta tuque avec de la broche ",
+    "image": "/static/img/broche.png",
+    "meaning": "Expression québécoise couramment utilisée, Prépare-toi, ça va brasser "
+  },
+
+  {
+    "text": "Être dans le champ / être dans les patates ",
+    "image": "/static/img/champ.png",
+    "meaning": "C’est une expression québécoise qui signifie se tromper. "
+  },
+
+  {
+    "text": "Parler à travers son chapeau",
+    "image": "/static/img/chapeau.png",
+    "meaning": "les Québécois se servent de cette expression pour désigner quelqu’un qui parle à tort et à travers. "
+  },
+
+  {
+    "text": "Cogner des clous",
+    "image": "/static/img/cogner.png",
+    "meaning": "Cette expression signifie que quelqu’un est vraiment fatigué et tente de rester éveillé malgré un état de fatigue évident. "
+  },
+
+  {
+    "text": "Dormir au gaz",
+    "image": "/static/img/dormir.png",
+    "meaning": "Si vous trouvez une personne un peu molle, lente au démarrage, peu réactive, au Québec on dirait d'elle qu'« elle dort au gaz ».  "
+  },
+
+  {
+    "text": "Avoir les yeux dans la graisse de bines",
+    "image": "/static/img/graisses.png",
+    "meaning": "Être fatigué dès le réveil, sentir qu’on n’est pas complètement réveillé, que la matinée ne sera pas des plus productives. "
+  },
+
+  {
+    "text": "Lâche pas la patate",
+    "image": "/static/img/lachepas.png",
+    "meaning": "C’est une expression québécoise qui signifie : ne perds pas courage, tu vas y arriver! "
+  },
+
+  {
+    "text": "Avoir des coups de pied dans l'cul",
+    "image": "/static/img/pied.png",
+    "meaning": "cette expression veut dire que l'on est quelqu'un de grand et d'imposant. "
+  },
+
+  {
+    "text": "Chien de poche",
+    "image": "/static/img/poche.png",
+    "meaning": "« Le chien de poche », c'est un peu comme un toutou qui ne cesse de vous coller, une personne trop collante "
+  },
+
+  {
+    "text": "Avoir les mains pleines de pouces",
+    "image": "/static/img/pouces.png",
+    "meaning": " il s'agit d'être très maladroit. "
+  },
+
+  {
+    "text": "Être assis sur son steak",
+    "image": "/static/img/steak.png",
+    "meaning": " désigne simplement une personne paresseuse, qui ne fait rien.  "
+  },
+
+  {
+    "text": "Se sécher les dents",
+    "image": "/static/img/sechdent.png",
+    "meaning": " désigne une personne hypocrite,  Le fait de sécher les dents signifie plus particulièrement un sourire forcé.  "
+  },
+
+  {
+    "text": "Niaiser avec la puck",
+    "image": "/static/img/puck.png",
+    "meaning": " Cette expression québécoise signifie qu’on n’arrive pas à prendre une décision. Au Québec, niaiser signifie faire des blagues ou perdre son temps, et la puck est la rondelle au hockey."
+  },
+
+  {
+    "text": "C’est tiguidou!",
+    "image": "/static/img/tiguidou.png",
+    "meaning": "C’est parfait, tout va bien."
+  },
+  {
+    "text": "Être dans les patates",
+    "image": "/static/img/patates.png",
+    "meaning": "Être complètement à côté de la plaque, se tromper."
+  },
+  {
+    "text": "Se tirer une bûche",
+    "image": "/static/img/buche.png",
+    "meaning": "S’asseoir (anciennement, les gens prenaient une bûche comme siège)."
+  },
+  {
+    "text": "Avoir la langue à terre",
+    "image": "/static/img/langue.png",
+    "meaning": "Être très fatigué, essoufflé."
+  },
+  {
+    "text": "Être habillé comme la chienne à Jacques",
+    "image": "/static/img/chienne.png",
+    "meaning": "Être mal habillé, sans goût."
+  }
+]
